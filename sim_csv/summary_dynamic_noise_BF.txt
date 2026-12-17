@@ -1,0 +1,68 @@
+====================================================================================================
+DYNAMIC PULSE BENCHMARK SUMMARY — PANASONIC NCR18650BF (Simulink R2024b, T_amb = 25 C, h = 10)
+====================================================================================================
+D1 (0-3.5A Pulse)      | Dur=5540 s | I_mean=1.860 A | Tc_max=33.67 C | dT_max=1.10 K | QRef_mean=0.3422 W (Qirr=0.3828 W)
+   HGR_BS      : RMSE=0.0019 W (0.56%)
+   HGR_Cal     : RMSE=0.0533 W (15.59%)
+   HGR_ECM(irr): RMSE=0.0679 W (17.72%)
+   HGR_ECM(tot): RMSE=0.1131 W (33.05%)
+   HGR_ECM+Rev : RMSE=0.0681 W (19.89%)
+D2 (0-6.0A EV Pulse)   | Dur=3118 s | I_mean=3.299 A | Tc_max=45.17 C | dT_max=2.60 K | QRef_mean=0.9416 W (Qirr=1.0152 W)
+   HGR_BS      : RMSE=0.0033 W (0.35%)
+   HGR_Cal     : RMSE=0.1311 W (13.92%)
+   HGR_ECM(irr): RMSE=0.4179 W (41.16%)
+   HGR_ECM(tot): RMSE=0.4811 W (51.10%)
+   HGR_ECM+Rev : RMSE=0.4196 W (44.56%)
+
+====================================================================================================
+MONTE CARLO SENSOR-NOISE SENSITIVITY (N=100, sigma_T=0.066 C, sigma_V=3.0 mV, sigma_I=10 mA)
+====================================================================================================
+
+Scenario A2 (1C CC, 25C):
+  Noise-free : BS=0.46% | Cal=4.32% | ECM(irr)=17.87% | ECM(tot)=30.44%
+  Noisy BS        :    1.82% ±  0.02%
+  Noisy Cal_raw   :  749.85% ± 11.36%
+  Noisy Cal_SG31  :   11.76% ±  0.46%
+  Noisy Cal_SG61  :    5.99% ±  0.20%
+  Noisy Cal_SG101 :    4.98% ±  0.09%
+  Noisy ECM_irr   :   17.88% ±  0.02%
+  Noisy ECM_tot   :   30.45% ±  0.02%
+
+Scenario B2 (1C Shock, 40C):
+  Noise-free : BS=0.54% | Cal=11.96% | ECM(irr)=34.90% | ECM(tot)=53.23%
+  Noisy BS        :    2.13% ±  0.03%
+  Noisy Cal_raw   :  878.57% ± 14.56%
+  Noisy Cal_SG31  :   17.62% ±  0.47%
+  Noisy Cal_SG61  :   12.97% ±  0.19%
+  Noisy Cal_SG101 :   12.24% ±  0.11%
+  Noisy ECM_irr   :   34.91% ±  0.02%
+  Noisy ECM_tot   :   53.24% ±  0.02%
+
+Scenario D1 (0-3.5A Pulse):
+  Noise-free : BS=0.56% | Cal=15.59% | ECM(irr)=17.72% | ECM(tot)=33.05%
+  Noisy BS        :    2.20% ±  0.03%
+  Noisy Cal_raw   : 1142.31% ± 13.53%
+  Noisy Cal_SG31  :   50.21% ±  0.46%
+  Noisy Cal_SG61  :   68.00% ±  0.29%
+  Noisy Cal_SG101 :   90.39% ±  0.12%
+  Noisy ECM_irr   :   17.75% ±  0.02%
+  Noisy ECM_tot   :   33.07% ±  0.02%
+
+--- Sweep Summary: HGR_BS vs Voltage Noise sigma_V (mV) ---
+  sigma_V =  0.0 mV : A2 BS NRMSE = 0.46% | D1 BS NRMSE = 0.56%
+  sigma_V =  1.0 mV : A2 BS NRMSE = 0.74% | D1 BS NRMSE = 0.89%
+  sigma_V =  2.0 mV : A2 BS NRMSE = 1.24% | D1 BS NRMSE = 1.50%
+  sigma_V =  3.0 mV : A2 BS NRMSE = 1.79% | D1 BS NRMSE = 2.16%
+  sigma_V =  5.0 mV : A2 BS NRMSE = 2.92% | D1 BS NRMSE = 3.51%
+  sigma_V =  8.0 mV : A2 BS NRMSE = 4.63% | D1 BS NRMSE = 5.60%
+  sigma_V = 10.0 mV : A2 BS NRMSE = 5.77% | D1 BS NRMSE = 7.00%
+
+--- Sweep Summary: HGR_Cal vs Temperature Noise sigma_T (C) ---
+  sigma_T = 0.000 C : A2(SG61)= 4.40%, A2(SG101)= 4.53% | D1(SG31)=47.36%, D1(SG61)=67.67%, D1(SG101)=90.34%
+  sigma_T = 0.010 C : A2(SG61)= 4.44%, A2(SG101)= 4.54% | D1(SG31)=47.44%, D1(SG61)=67.68%, D1(SG101)=90.35%
+  sigma_T = 0.020 C : A2(SG61)= 4.57%, A2(SG101)= 4.57% | D1(SG31)=47.63%, D1(SG61)=67.68%, D1(SG101)=90.34%
+  sigma_T = 0.040 C : A2(SG61)= 5.05%, A2(SG101)= 4.69% | D1(SG31)=48.47%, D1(SG61)=67.80%, D1(SG101)=90.36%
+  sigma_T = 0.066 C : A2(SG61)= 6.01%, A2(SG101)= 4.96% | D1(SG31)=50.07%, D1(SG61)=67.92%, D1(SG101)=90.38%
+  sigma_T = 0.100 C : A2(SG61)= 7.73%, A2(SG101)= 5.55% | D1(SG31)=53.35%, D1(SG61)=68.07%, D1(SG101)=90.48%
+  sigma_T = 0.150 C : A2(SG61)=10.39%, A2(SG101)= 6.54% | D1(SG31)=60.78%, D1(SG61)=69.22%, D1(SG101)=90.64%
+  sigma_T = 0.200 C : A2(SG61)=12.97%, A2(SG101)= 7.62% | D1(SG31)=68.73%, D1(SG61)=70.21%, D1(SG101)=90.76%

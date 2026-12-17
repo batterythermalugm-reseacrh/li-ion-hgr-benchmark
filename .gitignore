@@ -1,0 +1,18 @@
+# MATLAB / Simulink build caches and autosaves
+*.slxc
+*.asv
+*.mex*
+slprj/
+sfprj/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
